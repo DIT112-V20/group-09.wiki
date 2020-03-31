@@ -1,5 +1,5 @@
 * [Home](/DIT112-V20/group-09/wiki)
-* [Milestones](/DIT112-V20/group-09/milestones)
+* [Milestone Details](/DIT112-V20/group-09/milestones)
   * [Accurate physics](/DIT112-V20/group-09/wiki/Accurate-physics)
   * [Arduino compliance](/DIT112-V20/group-09/wiki/Arduino-compliance)
   * [Bluetooth emulation](/DIT112-V20/group-09/wiki/Bluetooth-emulation)
