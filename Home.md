@@ -1,1 +1,1 @@
-# It Just Works Wiki
+## It Just Works Wiki
