@@ -6,4 +6,4 @@ Functional requirements:
 * The system shall prepend `#include <Arduino.h>` to all input files that are elligible for being a C++ Translation Unit (TU)
 
 Non-functional requirements:
-* The system shall make a reasonable implementation of the Arduino standard features
+* The system shall provide an implementation of the Arduino standard features that produces reasonable output
