@@ -2,5 +2,8 @@
 The virtual vehicle physical behavior is close to the one of the real car.  
 Traveled distances are accurate.
   
-Stories:
+Functional requirements:
+* TBD  
+
+Non-functional requirements:
 * TBD

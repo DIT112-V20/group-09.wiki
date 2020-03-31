@@ -3,5 +3,8 @@ Arduino code using the libraries Wire and Servo compiles and the values passed t
   
 Note: the completion of this feature assuming all the previous ones are complete also means that the virtual vehicle can be controlled by user-provided code
   
-Stories:
+Functional requirements:
+* TBD  
+
+Non-functional requirements:
 * TBD

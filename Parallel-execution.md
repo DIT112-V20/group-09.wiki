@@ -2,5 +2,8 @@
 A sketch can be executed on the real car and on the virtual vehicle at the same time (by wrapping pio/arduino-builder).  
 (Pause/resume is not supported)
   
-Stories:
+Functional requirements:
+* TBD  
+
+Non-functional requirements:
 * TBD
