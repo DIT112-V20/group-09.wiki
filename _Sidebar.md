@@ -3,6 +3,7 @@
   * [Accurate physics](/DIT112-V20/group-09/wiki/Accurate-physics)
   * [Arduino compliance](/DIT112-V20/group-09/wiki/Arduino-compliance)
   * [Bluetooth emulation](/DIT112-V20/group-09/wiki/Bluetooth-emulation)
+  * [Compile 'n' run](/DIT112-V20/group-09/wiki/Compile-'n'-run)
   * [Configurable hardware](/DIT112-V20/group-09/wiki/Configurable-hardware)
   * [Demo code samples](/DIT112-V20/group-09/wiki/Demo-code-samples)
   * [Emulator UI](/DIT112-V20/group-09/wiki/Emulator-UI)
