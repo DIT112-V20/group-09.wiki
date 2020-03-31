@@ -4,7 +4,12 @@ Arduino code using the libraries Wire and Servo compiles and the values passed t
 Note: the completion of this feature assuming all the previous ones are complete also means that the virtual vehicle can be controlled by user-provided code
   
 Functional requirements:
-* TBD  
+* The system shall include drivers for Arduino Servo (`<Servo.h>`)
+* The system shall include drivers for Arduino I2C (`<Wire.h>`)
+* The system shall include drivers for Arduino SPI (`<SPI.h>`)
+* The system shall include drivers for Arduino EEPROM (`<EEPROM.h>`)
+* The system shall include drivers for Arduino Ethernet (`<Ethernet.h>`)
+* The system shall include drivers for Arduino SD (`<SD.h>`)
 
 Non-functional requirements:
-* TBD
+* The drivers should work well with the SmartCar platform and benefit from special integration
