@@ -2,7 +2,7 @@
 Additional explanations in Doxygen-generated docs Manpages for the emulator  
   
 Functional requirements:
-* TBD  
+* The system shall automatically generate Doxygen from source
 
 Non-functional requirements:
-* TBD
+* Code will have quality comments

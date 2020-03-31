@@ -3,7 +3,7 @@ A sketch can be executed on the real car and on the virtual vehicle at the same 
 (Pause/resume is not supported)
   
 Functional requirements:
-* TBD  
+* The system shall allow the user to run an Arduino sketch file to both the emulated and real smartcar at the same time
 
 Non-functional requirements:
-* TBD
+* Will be a seamless experience
