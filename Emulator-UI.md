@@ -15,6 +15,6 @@ Functional requirements:
   * The picker will only show sketch files
 
 Non-functional requirements:
-* The GUI will not be ugly™
-* The GUI will be easy to use™
-* The GUI will use a modern design langauge
+* Will not be ugly™
+* Will be easy to use™
+* Will use a modern design langauge
