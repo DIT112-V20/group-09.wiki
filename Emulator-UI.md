@@ -17,4 +17,4 @@ Functional requirements:
 Non-functional requirements:
 * Will not be ugly™
 * Will be easy to use™
-* Will use a modern design langauge
+* Will use a modern design language
