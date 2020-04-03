@@ -11,3 +11,33 @@
 - [Urho3D site](https://urho3d.github.io)
 - [Arduino Wiki](https://www.arduino.cc/reference/en/)
 - [SmartcarShield](https://github.com/platisd/smartcar_shield)
+
+
+### Repository structure
+
+- `/` : repository root directory
+  - `CMake/` : scripts and bits for normal CMake operation
+    - `Check/` : source files for performing the various platform checks by `try_compile` and friends
+    - `Modules/` : various CMake modules of this repository; meant to be `include ()`'ed
+  - `docs/*` Doxygen files
+  - `examples/` : example files to demonstrate the project's usability
+    - `arduino/` : Arduino-specific examples
+      - `sketches/*.ino` : example sketches
+      - `cxx/*.cxx` : example C++ files (to demonstrate equal SFINAEability of the Arduino interface) 
+  - `extras/mobile_remote_kit/**/*` Kotlin-based Android toolkit to control the emulator and tunnel for BLE emulation
+  - `include/` : project-wide header files
+    - `ardpolyfills/` : Arduino mock headers
+    - `stdpolyfills/` : Special polyfills for C++ toolchains with partial C++2a support
+    - `**/*.[hxx,txx]` : various utility headers that **need** to be available project-wide
+  - `modules/*/`
+    - `include/**/*.[hxx,txx]` : header files for the module (until C++2a Modules broadly available)
+    - `src/**/*.cxx` : module implementation source files
+    - `test/*.cxx` : sources for testing the module
+    - `CMakeLists.txt`: Subproject for the module (until C++2a Modules broadly available)
+    - `${MODULE_NAME}.ixx` : module interface (once C++2a Modules broadly available)
+  - `share/` : various resource files for runtime
+    - `CMakeLists.txt` : CMake project file for the runtime-loadable sketches
+  - `src/**/*.cxx` : emulator's non-modular sources
+  - `test/**/*.cxx` : sources for testing cross-module functionality
+  - `thirdparty/**/*` : build/install dependencies
+  - `*` : repository control files
