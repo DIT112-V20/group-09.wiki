@@ -35,8 +35,8 @@
     - `test/*.cxx` : sources for testing the module
     - `CMakeLists.txt`: Subproject for the module (until C++2a Modules broadly available)
     - `${MODULE_NAME}.ixx` : module interface (once C++2a Modules broadly available)
-  - `share/` : various resource files for runtime
-    - `CMakeLists.txt` : CMake project file for the runtime-loadable sketches
+  - `share/scme` : various resource files for runtime
+    - `toolchain/CMakeLists.txt` : CMake project file for the runtime-loadable sketches
   - `src/**/*.cxx` : emulator's non-modular sources
   - `test/**/*.cxx` : sources for testing cross-module functionality
   - `thirdparty/**/*` : build/install dependencies
