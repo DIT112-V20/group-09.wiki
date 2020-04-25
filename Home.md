@@ -13,6 +13,15 @@
 - [SmartcarShield](https://github.com/platisd/smartcar_shield)
 
 
+### Identifier casing
+
+#### C++
+
+- Macros should be in `SHOUTING_SNAKE_CASE`
+- Constructs that can have their address taken (variables and functions) should be in `snake_case`
+- Type names should be in `PascalCase`
+- Enumerators should be either in `SHOUTING_SNAKE_CASE` or in `snake_case`, but all enumerators in a given enum should follow the same convention
+
 ### Repository structure
 
 - `/` : repository root directory
