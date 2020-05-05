@@ -7,6 +7,8 @@ Header byte:
   (The following only applies to portable BoIP, excluding RCSMCE frames)
 - Bit 5 (32) : Data Frame if 0, Bluetooth control if 1
 
+Note: secure mode indicates whether there is encrypted data or not
+
 Bluetooth Data Frame:
 - Header byte (continuation)
     - Bit 4 (16): 1 when last packet of transmission, 0 otherwise
