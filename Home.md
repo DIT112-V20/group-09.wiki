@@ -12,6 +12,9 @@
 - [Arduino Wiki](https://www.arduino.cc/reference/en/)
 - [SmartcarShield](https://github.com/platisd/smartcar_shield)
 
+### CMake configuration variables
+
+- `SMCE_STDLIB_DEBUG`: Define truthy to enable debug mode on the standard library in use if possible (falsy by default)
 
 ### Identifier casing
 
