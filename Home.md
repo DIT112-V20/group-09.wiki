@@ -12,6 +12,10 @@
 - [Arduino Wiki](https://www.arduino.cc/reference/en/)
 - [SmartcarShield](https://github.com/platisd/smartcar_shield)
 
+### Environment variables
+
+- `SMCE_OPTIONS`: Path to a smce config file, used if there are no config files found in the directory the binary was called from.
+
 ### CMake configuration variables
 
 - `SMCE_STDLIB_DEBUG`: Define truthy to enable debug mode on the standard library in use if possible (falsy by default)
