@@ -17,17 +17,41 @@
   - Press the `+` sign 
   - Select `System` in drop-down menu
   - Fill in config info:
-    - Name: `GNU GCC<VersionOfYourGCC>` (Example: `GNU GCC9>`)
+    - Name: `GNU GCC<VersionOfYourGCC>` (Example: `GNU GCC9`)(Suggested)
     - C Compiler: `GCC-<VersionOfYourGCC>` (Example: `GCC-9>`)
     - C++ Compiler: `g++-<VersionOfYourGCC>` (Example: `g++-9>`)
   - For Clang, same step as above but different config info:
-    - Name: `GNU GCC<VersionOfYourGCC>` (Example: `GNU GCC9>`)
-    - C Compiler: `GCC-<VersionOfYourGCC>` (Example: `GCC-9>`)
-    - C++ Compiler: `g++-<VersionOfYourGCC>` (Example: `g++-9>`)
+    - Name: `Clang/LLVM10`(Suggested)
+    - C Compiler: `/usr/local/opt/llvm/bin/clang`
+    - C++ Compiler: `/usr/local/opt/llvm/bin/clang++`
   - Click `OK`
 
-Add your toolchain to CMake build
-Put the following statement in CMake option
--DURHO3D_HOME=PathToYou Urho3D SDK
-Config before the build is good to go
-***
+### 2. Config CMake with your toolchains and Urho3D
+  - `Preference` -> `Build, Excecution, Deployment` -> `CMake` (Clion search helps to find it)
+  - Press the `+` sign 
+  - Fill in config info:
+    - Build type: Choose `Debug`
+    - Name: `Debug-GNU GCC<VersionOfYourGCC>` (Suggested)
+    - Toolchain: Choose `GNU GCC<VersionOfYourGCC>` (Or other name for GCC which been added in toolchains)
+    - CMake options: `-DURHO3D_HOME=<PathToYourUrho3Dsdk>` (Example: `-DURHO3D_HOME=/Users/Bob/Downloads/Urho3D-1.7.1`)
+  - For Clang, same step as above but different config info:
+    - Build type: Choose `Debug`
+    - Name: `Debug-Clang/LLVM10` (Suggested)
+    - Toolchain: Choose `Clang/LLVM10` (Or other name for Clang which been added in toolchains)
+    - CMake options: `-DURHO3D_HOME=<PathToYourUrho3Dsdk>` (Example: `-DURHO3D_HOME=/Users/Bob/Downloads/Urho3D-1.7.1`)
+  - Click `OK`
+
+### 3. Reload CMake project
+  - Delete the `cmake-build-<YourCMakeConfigName>` folders
+  - Click `CMake` tab in the bottom
+  - Click the first icon in the left side to reload CMake project
+
+### 4. Build
+  - Choose target
+    - `smartcar_emul` for the emulator
+    - Several Test target if you need them
+  - Choose CMake config
+    - `Debug-GNU GCC<VersionOfYourGCC>` or `Debug-Clang/LLVM10`
+  - Click `Run` or `Debug`
+
+
