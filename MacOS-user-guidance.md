@@ -1,4 +1,4 @@
-# MacOS user build guidance
+## MacOS user build guidance
 
 Install home-brew()
 Install gcc 9+ or Clang 10
