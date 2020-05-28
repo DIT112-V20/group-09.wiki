@@ -1,7 +1,9 @@
-## MacOS user build guidance
-
-Install home-brew()
+Install homebrew
+> `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
 Install gcc 9+ or Clang 10
+> gcc: `brew install gcc`
+> Clang: `brew install llvm`
+
 Download urho3D 1.7.1(Guidance for installation is available in Urho3D official website)
 
 If you build the project with CLion
