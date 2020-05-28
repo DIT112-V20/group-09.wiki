@@ -1,13 +1,11 @@
 ## Install necessary dependencies
-### 1. Install homebrew 
-  - https://brew.sh/
+### 1. Install [Homebrew](https://brew.sh/)
 
 ### 2. Install gcc 9+ or Clang 10
   - gcc: `brew install gcc`
   - Clang: `brew install llvm`
 
-### 3. Download urho3D 1.7.1 Prebuilt
-  - https://urho3d.github.io/
+### 3. Download [Urho3D](https://urho3d.github.io/) 1.7.1 Prebuilt
   - Unzip folder should be in the path where can be easily accessed later
 
 ## Build the project with CLion
