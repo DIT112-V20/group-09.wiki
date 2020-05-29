@@ -53,6 +53,6 @@ Guidance with images is available [here](https://imgur.com/a/STFmzTp) :)
     - Several Test target if you need them
   - Choose CMake config
     - `Debug-GNU GCC${GCC_VERSION}` or `Debug-Clang/LLVM10`
-  - Click `Run` or `Debug`
+  - Click `Build`, `Run` or `Debug`
 
 
