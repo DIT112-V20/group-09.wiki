@@ -11,7 +11,7 @@
 ## Build the project with CLion
 
 ### 1. Config your toolchain for GCC and Clang in Clion preference
-  - `Preference` -> `Build, Excecution, Deployment` -> `Toolchains` (Clion search helps to find it)
+  - `Preferences` -> `Build, Excecution, Deployment` -> `Toolchains` (Clion search helps to find it)
   - Press the `+` sign 
   - Select `System` in drop-down menu
   - Fill in config info:
@@ -25,7 +25,7 @@
   - Click `OK`
 
 ### 2. Config CMake with your toolchains and Urho3D
-  - `Preference` -> `Build, Excecution, Deployment` -> `CMake` (Clion search helps to find it)
+  - `Preferences` -> `Build, Excecution, Deployment` -> `CMake` (Clion search helps to find it)
   - Press the `+` sign 
   - Fill in config info:
     - Build type: Choose `Debug`
