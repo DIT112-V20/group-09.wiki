@@ -1,5 +1,5 @@
 * [Home](/DIT112-V20/group-09/wiki)
-* [MacOS build guidance] (/DIT112-V20/group-09/wiki/MacOS-user-build-guidance)
+* [Home](/DIT112-V20/group-09/wiki)
 * [Milestone details](/DIT112-V20/group-09/milestones)
   * [Accurate physics](/DIT112-V20/group-09/wiki/Accurate-physics)
   * [Arduino compliance](/DIT112-V20/group-09/wiki/Arduino-compliance)
