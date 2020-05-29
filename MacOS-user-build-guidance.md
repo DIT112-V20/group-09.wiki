@@ -16,8 +16,8 @@
   - Select `System` in drop-down menu
   - Fill in config info:
     - Name: `GNU GCC${GCC_VERSION}` (Example: `GNU GCC9`)(Suggested)
-    - C Compiler: `GCC-${GCC_VERSION}` (Example: `GCC-9>`)
-    - C++ Compiler: `g++-${GCC_VERSION}` (Example: `g++-9>`)
+    - C Compiler: `GCC-${GCC_VERSION}` (Example: `gcc-9`)
+    - C++ Compiler: `g++-${GCC_VERSION}` (Example: `g++-9`)
   - For Clang, same step as above but different config info:
     - Name: `Clang/LLVM10`(Suggested)
     - C Compiler: `/usr/local/opt/llvm/bin/clang`
