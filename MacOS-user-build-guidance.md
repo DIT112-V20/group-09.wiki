@@ -25,7 +25,6 @@ Guidance with images is available [here](https://imgur.com/a/STFmzTp) :)
     - C Compiler: `/usr/local/opt/llvm/bin/clang`
     - C++ Compiler: `/usr/local/opt/llvm/bin/clang++`
   - Click `OK`
-  - Guidance with images is [here](https://imgur.com/a/EcCDoJu) if you need
 
 ### 2. Config CMake with your toolchains and Urho3D
   - `Preferences` -> `Build, Execution, Deployment` -> `CMake`
