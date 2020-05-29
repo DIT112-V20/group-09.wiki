@@ -10,6 +10,8 @@
 
 ## Build the project with CLion
 
+Guidance with images is available [here](https://imgur.com/a/STFmzTp) :)
+
 ### 1. Config your toolchain for GCC and Clang in CLion preference
   - `Preferences` -> `Build, Execution, Deployment` -> `Toolchains`
   - Press the `+` sign 
