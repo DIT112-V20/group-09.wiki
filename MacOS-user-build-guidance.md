@@ -12,7 +12,6 @@
 
 ### 1. Config your toolchain for GCC and Clang in CLion preference
   - `Preferences` -> `Build, Execution, Deployment` -> `Toolchains`
-  ![](/Users/coulsonchen/Desktop/Screenshot 2020-05-29 at 10.36.16.png)
   - Press the `+` sign 
   - Select `System` in drop-down menu
   - Fill in config info:
