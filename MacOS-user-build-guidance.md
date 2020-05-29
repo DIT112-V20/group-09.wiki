@@ -15,9 +15,9 @@
   - Press the `+` sign 
   - Select `System` in drop-down menu
   - Fill in config info:
-    - Name: `GNU GCC[$VersionOfYourGCC]` (Example: `GNU GCC9`)(Suggested)
-    - C Compiler: `GCC-[$VersionOfYourGCC]` (Example: `GCC-9>`)
-    - C++ Compiler: `g++-[$VersionOfYourGCC]` (Example: `g++-9>`)
+    - Name: `GNU GCC${GCC_VERSION}` (Example: `GNU GCC9`)(Suggested)
+    - C Compiler: `GCC-${GCC_VERSION}` (Example: `GCC-9>`)
+    - C++ Compiler: `g++-${GCC_VERSION}` (Example: `g++-9>`)
   - For Clang, same step as above but different config info:
     - Name: `Clang/LLVM10`(Suggested)
     - C Compiler: `/usr/local/opt/llvm/bin/clang`
@@ -29,8 +29,8 @@
   - Press the `+` sign 
   - Fill in config info:
     - Build type: Choose `Debug`
-    - Name: `Debug-GNU GCC<VersionOfYourGCC>` (Suggested)
-    - Toolchain: Choose `GNU GCC<VersionOfYourGCC>` (Or other name for GCC which been added in toolchains)
+    - Name: `Debug-GNU GCC${GCC_VERSION}` (Suggested)
+    - Toolchain: Choose `GNU GCC${GCC_VERSION}` (Or other name for GCC which been added in toolchains)
     - CMake options: `-DURHO3D_HOME=<PathToYourUrho3Dsdk>` (Example: `-DURHO3D_HOME=/Users/Bob/Downloads/Urho3D-1.7.1`)
   - For Clang, same step as above but different config info:
     - Build type: Choose `Debug`
@@ -40,16 +40,16 @@
   - Click `OK`
 
 ### 3. Reload CMake project
-  - Delete the `cmake-build-<YourCMakeConfigName>` folders
+  - Delete the `cmake-build-${CMAKE_CONFIG_NAME}` folders
   - Click `CMake` tab in the bottom
-  - Click the first icon in the left side to reload CMake project
+  - Click the first icon on the left side to reload CMake project
 
 ### 4. Build
   - Choose target
     - `smartcar_emul` for the emulator
     - Several Test target if you need them
   - Choose CMake config
-    - `Debug-GNU GCC<VersionOfYourGCC>` or `Debug-Clang/LLVM10`
+    - `Debug-GNU GCC${GCC_VERSION}` or `Debug-Clang/LLVM10`
   - Click `Run` or `Debug`
 
 
