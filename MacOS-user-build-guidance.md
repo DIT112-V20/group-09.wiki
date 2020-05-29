@@ -36,7 +36,7 @@
     - Build type: Choose `Debug`
     - Name: `Debug-Clang/LLVM10` (Suggested)
     - Toolchain: Choose `Clang/LLVM10` (Or other name for Clang which been added in toolchains)
-    - CMake options: `-DURHO3D_HOME=<PathToYourUrho3Dsdk>` (Example: `-DURHO3D_HOME=/Users/Bob/Downloads/Urho3D-1.7.1`)
+    - CMake options: `-DURHO3D_HOME=${PATH_TO_URHO3D}` (Example: `-DURHO3D_HOME=/Users/Bob/Downloads/Urho3D-1.7.1`)
   - Click `OK`
 
 ### 3. Reload CMake project
