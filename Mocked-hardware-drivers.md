@@ -7,8 +7,6 @@ Functional requirements:
 * The system shall include drivers for Arduino Servo (`<Servo.h>`)
 * The system shall include drivers for Arduino I2C (`<Wire.h>`)
 * The system shall include drivers for Arduino SPI (`<SPI.h>`)
-* The system may include drivers for Arduino EEPROM (`<EEPROM.h>`)
-* The system may include drivers for Arduino SD (`<SD.h>`)
 
 Non-functional requirements:
 * The drivers should work well with the SmartCar platform and benefit from special integration
