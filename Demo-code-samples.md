@@ -2,11 +2,11 @@
 2 to 3 code samples using the smartcar_shield library that demonstrate the usability of smartcar_emul
 
 Functional requirements:
-• The emulator shall come with pre existing code samples
-• The sketches shall demostrate basic movement and obstacle avoidance
+*  The emulator shall come with pre existing code samples
+* The sketches shall demostrate basic movement and obstacle avoidance
 
 Non-functional requirements:
-• The sketches will use arduino library to control the movement and the activation of sensors
+* The sketches will use arduino library to control the movement and the activation of sensors
 
 
 
