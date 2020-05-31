@@ -8,7 +8,6 @@ Functional requirements:
   * Back
   * Up
   * Down  
-* The system shall allow the user to configure which inputs will be used
 
 Non-functional requirements:
 * Movement will be smooth
