@@ -3,7 +3,7 @@
 ### 1. Install [Visual Studio](https://visualstudio.microsoft.com/downloads/)
 
 ### 2. Install Clang 10 or MSVC
-  - Clang: Install [Clang 10.0.0](https://releases.llvm.org/download.html)
+  - Clang: Install [Clang 10.0.0](https://releases.llvm.org/download.html). 
     Video tutorial for clang installation available [here](https://www.youtube.com/watch?v=u98Mh8qLIjo)
   - MSVC: Pre-Installed with Visual Studio
 
